@@ -47,6 +47,6 @@
 		"prettier": "3.10.3",
 		"release-it": "21.3.0",
 		"rust-just": "1.59.0",
-		"typescript": "6.0.3"
+		"typescript": "7.1.2"
 	}
 }
